@@ -33,7 +33,7 @@ const PROJETS = [
     imageSrc: "startrek.webp",
     imageAlt: "Lunar Lander simulation for Startrek project",
     skills: ["Python", "PyTorch", "Gymnasium", "Deep RL"],
-    repoLink: "https://github.com/EpitechBachelorPromo2028/B-SPE-312-LIL-3-1-starttrek-7",
+    repoLink: "https://github.com/jarodpg/Startrek",
   },
   {
     id: "tardis",
