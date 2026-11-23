@@ -12,7 +12,7 @@ import "./Hero.css";
 //  TES INFOS
 // ================================================================
 const EMAIL = "jarodputman@gmail.com";
-const CV = "for all Jarod Putman-Grain.pdf";
+const CV = "CV Jarod Putman-Grain.pdf";
 
 // Affiché après "Computer Science student,"
 const ROLE = "AI & Data enthusiast";

@@ -24,6 +24,18 @@ const ANNEES = [
 // ================================================================
 const PROJETS = [
   {
+    id: "startrek",
+    categories: ["ai-data"],
+    year: 2,
+    title: "Startrek",
+    description:
+      "Deep Reinforcement Learning algorithms (DQN & PPO) trained with PyTorch to master the LunarLander environment.",
+    imageSrc: "startrek.webp",
+    imageAlt: "Lunar Lander simulation for Startrek project",
+    skills: ["Python", "PyTorch", "Gymnasium", "Deep RL"],
+    repoLink: "https://github.com/EpitechBachelorPromo2028/B-SPE-312-LIL-3-1-starttrek-7",
+  },
+  {
     id: "tardis",
     categories: ["ai-data"],
     year: 1,
