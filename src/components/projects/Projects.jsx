@@ -44,7 +44,7 @@ const PROJETS = [
       "Web app built with Streamlit using a Scikit-learn model to predict train delays from CSV data.",
     imageSrc: "tardis.webp",
     imageAlt: "Screenshot of the Train Delay IA app",
-    skills: ["Python", "Sklearn", "Streamlit"],
+    skills: ["Python", "Sklearn", "Streamlit", "Data"],
     repoLink: "https://github.com/jarodpg/Tardis-Train-Delay-IA",
   },
   {
@@ -56,7 +56,7 @@ const PROJETS = [
       "Medical imaging assistant: pneumonia detection on chest X-rays (supervised) and triage of patient testimonials by clustering (unsupervised).",
     imageSrc: "cvrie.webp",
     imageAlt: "Cover of the Dr CVRIE project",
-    skills: ["Python", "Sklearn", "Pandas", "Jupyter"],
+    skills: ["Python", "Sklearn", "Pandas", "Jupyter", "Data"],
     repoLink: "https://github.com/jarodpg/CVRIE-IA-Medical-Assistant",
   },
   {
@@ -68,7 +68,7 @@ const PROJETS = [
       "Tech job aggregator with automated scraping, AI-based job recommendations and real-time applications, built as containerized microservices.",
     imageSrc: "techyourjob.webp",
     imageAlt: "Cover of the Tech Your Job app",
-    skills: ["Next.js", "TypeScript", "FastAPI", "Docker"],
+    skills: ["Next.js", "TypeScript", "FastAPI", "Docker", "Data"],
     repoLink: "https://github.com/jarodpg/Tech-Your-Job",
   },
   {
@@ -80,7 +80,7 @@ const PROJETS = [
       "Exploratory data analysis and predictive models on millions of grocery orders to turn raw data into business insights.",
     imageSrc: "nextbuy.webp",
     imageAlt: "Cover of the NextBuy project",
-    skills: ["Python", "Pandas", "Sklearn", "LightGBM"],
+    skills: ["Python", "Pandas", "Sklearn", "LightGBM", "Data"],
     repoLink: "https://github.com/jarodpg/NextBuy",
   },
   {
