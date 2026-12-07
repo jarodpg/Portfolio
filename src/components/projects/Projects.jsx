@@ -24,6 +24,18 @@ const ANNEES = [
 // ================================================================
 const PROJETS = [
   {
+    id: "flowshopper",
+    categories: ["web", "ai-data"],
+    year: 2,
+    title: "Nibag Flowshopper",
+    description:
+      "Epitech team project where an AI team and a Web team deliver one product: an online grocery store powered by a local recommendation system, with payments, a back-office and GDPR compliance.",
+    imageSrc: "flowshopper.webp",
+    imageAlt: "Logo of the Nibag Flowshopper grocery store",
+    skills: ["Next.js", "TypeScript", "FastAPI", "Sklearn", "PostgreSQL", "Docker"],
+    repoLink: "https://github.com/jarodpg/Nibag-Flowshopper",
+  },
+  {
     id: "startrek",
     categories: ["ai-data"],
     year: 2,
