@@ -14,7 +14,6 @@
   background: linear-gradient(to bottom, rgba(12, 5, 5, 0.4), rgba(12, 5, 5, 0.85));
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border-top: 1px solid var(--ft-line);
 
   font-family: 'Satoshi', system-ui, sans-serif;
   color: #ffffff;
@@ -78,28 +77,23 @@
   align-items: center;
   gap: 0.6rem;
   margin-top: 1.25rem;
-  padding: 0.5rem 0.9rem 0.5rem 0.75rem;
-  border-radius: 14px;
-  background: rgba(74, 222, 128, 0.08);
-  border: 1px solid rgba(74, 222, 128, 0.3);
-  color: #bbf7d0;
   font-size: 0.88rem;
   font-weight: 700;
   line-height: 1.4;
   text-decoration: none;
-  transition: border-color 0.2s ease;
+  transition: color 0.2s ease;
+  color: #e4e4e7;
 }
 
 .ft-status:hover {
-  border-color: rgba(74, 222, 128, 0.65);
+  color: #ffffff;
 }
 
 .ft-dot {
   flex-shrink: 0;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #4ade80;
+  width: 2rem;
+  height: 2px;
+  background: var(--ft-red);
 }
 
 .ft-col-title {
@@ -141,7 +135,6 @@
   gap: 0.75rem 1.5rem;
   margin-top: clamp(2rem, 5vh, 3rem);
   padding-top: 1.25rem;
-  border-top: 1px solid var(--ft-line);
   color: var(--ft-subtle);
   font-size: 0.85rem;
 }
@@ -153,17 +146,16 @@
   margin-left: auto;
   padding: 0.5rem 0.9rem;
   border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 0;
   background: transparent;
   color: #ffffff;
   font: inherit;
   font-weight: 700;
   cursor: pointer;
-  transition: border-color 0.2s ease, background 0.2s ease;
+  transition: background 0.2s ease;
 }
 
 .ft-totop:hover {
-  border-color: var(--ft-red);
   background: rgba(200, 39, 47, 0.12);
 }
 

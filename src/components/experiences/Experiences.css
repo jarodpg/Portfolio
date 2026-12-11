@@ -155,20 +155,19 @@
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   border-radius: 18px;
   background: rgba(20, 10, 10, 0.55);
-  border: 1px solid var(--xp-line);
+  border: 0;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
   overflow: hidden;
-  transition: border-color 0.25s ease;
+  transition: background 0.25s ease;
 }
 
 .xp-panel:hover {
-  border-color: rgba(200, 39, 47, 0.45);
+  background: rgba(30, 14, 14, 0.65);
 }
 
 .xp-row.is-current .xp-panel {
-  border-color: rgba(200, 39, 47, 0.45);
   box-shadow:
     0 0 22px rgba(200, 39, 47, 0.15),
     0 14px 36px rgba(0, 0, 0, 0.35);
@@ -178,7 +177,6 @@
   position: relative;
   padding: 1.1rem 1.35rem;
   background: linear-gradient(135deg, rgba(200, 39, 47, 0.12), transparent 70%);
-  border-right: 1px solid var(--xp-line);
 }
 
 .xp-work {
@@ -252,7 +250,7 @@
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
   background: rgba(200, 39, 47, 0.16);
-  border: 1px solid rgba(200, 39, 47, 0.5);
+  border: 0;
   color: #ffb3b6;
   font-size: 0.75rem;
   font-weight: 700;
@@ -271,7 +269,6 @@
 
 .xp-job + .xp-job {
   padding-top: 0.9rem;
-  border-top: 1px solid var(--xp-line);
 }
 
 .xp-skills {
@@ -287,7 +284,7 @@
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  border: 0;
   color: #d4d4d8;
   font-size: 0.75rem;
   font-weight: 700;
@@ -302,7 +299,7 @@
   padding: 0.75rem 0.9rem;
   border-radius: 12px;
   background: rgba(200, 39, 47, 0.07);
-  border: 1px dashed rgba(200, 39, 47, 0.6);
+  box-shadow: inset 3px 0 0 var(--xp-red);
 }
 
 .xp-open + .xp-job {
@@ -312,11 +309,9 @@
 
 .xp-dot {
   flex-shrink: 0;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #4ade80;
-  box-shadow: 0 0 10px rgba(74, 222, 128, 0.7);
+  width: 1.5rem;
+  height: 2px;
+  background: var(--xp-red);
 }
 
 .xp-open-body {
@@ -369,10 +364,6 @@
     grid-template-columns: 1fr;
   }
 
-  .xp-degree {
-    border-right: 0;
-    border-bottom: 1px solid var(--xp-line);
-  }
 
   .xp-period {
     padding-right: 1.9rem;
